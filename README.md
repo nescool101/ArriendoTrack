@@ -26,7 +26,7 @@ ArriendoTrack/
 
 ## Deployment
 
-Hosted via GitHub Pages: Settings > Pages > Source: `main` branch, `/ (root)`.
+Production: https://arriendotrack.vercel.app (Vercel). GitHub Pages also serves `main`; its canonical tag points to Vercel.
 
 ## Contact
 
